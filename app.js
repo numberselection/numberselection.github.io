@@ -8,7 +8,7 @@
   function card(item) {
     const msg = encodeURIComponent(`Hi, I'm interested in mobile number ${item.number}. Please confirm current availability and details.`);
     return `<article class="number-card-item">
-      <div class="item-top"><span class="tag">${escapeHtml(item.category)}</span><span class="network">${escapeHtml(item.network)}</span></div>
+      <div class="item-top"><span class="tag">${escapeHtml(item.category)}</span><span class="vip-badge">VIP</span></div>
       <div class="digits">${escapeHtml(item.number)}</div>
       <div class="item-bottom"><div><small>ASKING PRICE</small><strong>${money(Number(item.price)||0)}</strong></div>
       <a class="enquire" href="https://wa.me/${wa}?text=${msg}" target="_blank" rel="noopener">Enquire ↗</a></div>
