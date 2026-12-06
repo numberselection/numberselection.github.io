@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Find your perfect fancy mobile number. Browse premium, repeated, mirror and special mobile numbers.">
+  <title>FancyNumber | Find Your Signature Number</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">F</span><span>fancy<span class="gold">number</span><small>YOUR NUMBER. YOUR IDENTITY.</small></span></a>
+    <nav><a href="#numbers">Browse numbers</a><a href="#how">How it works</a><a class="nav-cta" href="https://wa.me/917867033033" target="_blank" rel="noopener">WhatsApp us ↗</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <span class="eyebrow">THE PREMIUM NUMBER COLLECTION</span>
+        <h1>A number that<br><em>stands out.</em></h1>
+        <p>Discover memorable mobile numbers that make a lasting impression. Find your pattern, choose your number, and enquire directly on WhatsApp.</p>
+        <a class="button button-gold" href="#numbers">Explore numbers <span>→</span></a>
+        <div class="trust-row"><span>✦ Curated patterns</span><span>✦ Simple WhatsApp enquiry</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="number-card"><span class="card-label">YOUR NEXT NUMBER</span><strong>7867 <b>••••••</b></strong><div class="card-bottom"><span>FANCYNUMBER</span><span>✦ PREMIUM</span></div></div>
+        <div class="floating-chip chip-one">✦ UNIQUE</div><div class="floating-chip chip-two">PREMIUM COLLECTION</div>
+      </div>
+    </section>
+
+    <section class="stats"><div><strong>01</strong><span>Find your pattern</span></div><div><strong>02</strong><span>Choose your number</span></div><div><strong>03</strong><span>Enquire on WhatsApp</span></div></section>
+
+    <section class="catalogue section" id="numbers">
+      <div class="section-heading"><div><span class="eyebrow">THE COLLECTION</span><h2>Find your <em>number.</em></h2><p>Search the collection and discover a number that feels like yours.</p></div><span class="live-pill"><i></i> COLLECTION</span></div>
+      <div class="filters">
+        <label class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Search last digits or full number..." autocomplete="off"></label>
+        <select id="category"><option value="">All categories</option></select>
+        <select id="network"><option value="">All networks</option><option>Airtel</option><option>Jio</option><option>Vi</option><option>BSNL</option></select>
+        <select id="sort"><option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option></select>
+      </div>
+      <div class="result-line"><span id="result-count">0 numbers</span><button class="text-button" id="clear">Clear filters ↺</button></div>
+      <div class="number-grid" id="number-grid"></div>
+      <div class="empty-state" id="empty" hidden><div>⌕</div><h3>No matching numbers</h3><p>Try another search or clear your filters.</p></div>
+      <p class="demo-note">Demo catalogue: replace the sample entries in <code>data.js</code> with your actual available numbers before publishing.</p>
+    </section>
+
+    <section class="how section" id="how"><div class="how-copy"><span class="eyebrow">SIMPLE & DIRECT</span><h2>Your number.<br><em>Three easy steps.</em></h2><p>Choose a number you love. Send an enquiry through WhatsApp. Our team will help you with availability and the next steps.</p></div><div class="steps"><article><b>01</b><div><h3>Explore</h3><p>Browse our collection or search for your favourite digit pattern.</p></div></article><article><b>02</b><div><h3>Select</h3><p>Check the listed price, network and number details.</p></div></article><article><b>03</b><div><h3>Enquire</h3><p>Tap WhatsApp enquiry to ask about current availability.</p></div></article></div></section>
+
+    <section class="bottom-cta"><span class="eyebrow">HAVE A PATTERN IN MIND?</span><h2>Let's find your <em>perfect number.</em></h2><a class="button button-dark" href="https://wa.me/917867033033?text=Hi%2C%20I%20am%20looking%20for%20a%20fancy%20mobile%20number.">Chat on WhatsApp ↗</a></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">F</span><span>fancy<span class="gold">number</span><small>YOUR NUMBER. YOUR IDENTITY.</small></span></a><span>© <span id="year"></span> FancyNumber. All rights reserved.</span><a href="https://wa.me/917867033033">WhatsApp: +91 78670 33033</a></footer>
+  <a class="wa-float" href="https://wa.me/917867033033?text=Hi%2C%20I%20am%20interested%20in%20a%20fancy%20mobile%20number." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">◉</a>
+  <script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>
