@@ -1,4 +1,4 @@
-# FancyNumber starter website
+# NumberSelection starter website
 
 A responsive, static VIP/fancy mobile number catalogue with search, category/network filters, price sorting and WhatsApp enquiry links.
 
